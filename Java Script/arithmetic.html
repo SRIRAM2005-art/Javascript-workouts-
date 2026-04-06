@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operators</title>
+</head>
+<body>
+     <p> Arithmetic-Operators </p>
+    <script>
+       
+        let a=10;
+        let b=20;
+        document.write("this is the addition of a and b:", a+b,"<br>"); //addition
+        document.write("this is the subtraction of a and b:",a-b , "<br>"); //subtraction
+        document.write("this is the multiplication of a and b:",a*b , "<br>"); //multiplictaion
+        document.write("this is the division of a and b:",a/b ,"<br>"); //division
+        document.write("this is the modulus of a and b:",a%b , "<br>"); //modulus
+    </script>
+
+    <p> Assignment-Operator</p>
+    <script>
+        let c=20;
+        document.write("The new value of c is been assigned to c : ", c,"<br>"); //only c
+         document.write("The new value of c is been assigned to c : ", c += 3,"<br>"); //assignment addition
+          document.write("The new value of c is been assigned to c : ", c -= 3,"<br>"); //assignment subtraction
+           document.write("The new value of c is been assigned to c : ", c *= 3,"<br>"); //assignment multiplication
+            document.write("The new value of c is been assigned to c : ", c /= 3,"<br>"); //assignment division
+             document.write("The new value of c is been assigned to c : ", c %= 3,"<br>"); //assignment modulus
+    </script>
+
+    <p> Comparision-operators </p>
+    <script>
+        let d = 20;
+      
+        document.write(d == 20 , "<br>");
+         document.write(d != 20 , "<br>");
+          document.write(d >= 20 , "<br>");
+           document.write(d >= 20 , "<br>");
+            document.write(d < 20 , "<br>");
+             document.write(d <= 20 , "<br>");
+    </script>
+
+    <p> Logical-Operator</p>
+    <script>
+        let g = true;
+        let h = false;
+        let i = false;
+        document.write(g && h,"<br>"); // true (multiply)
+        document.writeln(g || h,"<br>"); // true (add)
+        document.write(!i ,"<br>"); // true(reverse)
+    </script>
+
+    <p> Ternary-Operators</p>
+    <script>
+        let j = 10;
+        let k = 20;
+        result = (j>k)? 100:200;
+        document.write(result);
+    </script>
+
+    <script>
+        window.alert(5+6);
+    </script>
+</body>
+</html>

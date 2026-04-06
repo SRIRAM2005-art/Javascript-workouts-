@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loops</title>
+</head>
+<body>
+    
+    <h3>For loops</h3>
+    <h4>For loop in javascript is the most commonly used loop to execute the block of code a specific number of times.
+        syntax: for(initialization ; condition; increment/decrement){
+            //code to be executed ;
+        } 
+        Initialization -> Run Once(start value)
+        condition -> Checked before each iteration
+        increment/decrement -> update loop variable 
+        example: crorepathi -> the length of the iterations is KNOWN
+    </h4>
+    <script>  //let is used only for a certain block of elements , but in case of var it can be accessed throughout the code 
+        for(let i = 1 ; i <= 5; i++) {   //starts from 1 and it will get printed till 5
+            document.writeln("numebr:" + i + "<br>");   //to print output as we mentioned i before 
+        }
+    </script><hr>
+
+
+    <h3>While loop</h3>
+    <h4>Definition: The while loop executes the set of statements as long as the condition is true.
+        Condition checked before execution. If condition is false initially -> loop won't run.
+        Synatx: while (expression) {
+            Statements to be executed if the expression is true
+        }
+
+    example: Currency checking/evaluator -> till the condition is false it will execute. the length is unknown 
+    </h4>
+
+    <script>
+        let i = 1;   //creating the variable to store the value 
+        while(i<=5) {   //check the condition before starting the loop 
+            document.write("Number:" + i +"<br>");    //to print the values one by one 
+        }
+    </script><hr>
+
+    <h3>do while loop</h3>
+    <h4>Executes atleast one time if the conditionis false .
+        Syntax: do{
+            statement to be executed;
+            increment;
+        } while (expression)
+
+        example: OOT Platform -> where the first episode will run before we subscribe 
+    </h4>
+
+    <script>
+        let k = 1;
+        do{
+            document.writeln("value:" + k +"<br>");
+            k++ ;
+        }  while(K <= 5)
+    </script><hr>
+
+    <h3>Fir-in loop</h3>
+    <h4>The for-in loop is used to loop through object properties.
+        In each iteration , one property from object is assigned to a variablename and this loop continues till all the properties of the object are executed/exhausted.
+        Synatx: for(variablename in the object) {
+            statement or block to execute 
+        }
+    </h4>
+    <script>
+        const Student = {
+            name : "Dinesh",
+            age : 21,
+            course : "B.TECH"
+        };
+        for(let key in student) {
+            document.writeln(key + ":" +student[key] +"<br>");
+        }
+    </script>
+
+    <script>
+        var aproperty;
+        for (aproperty in navigator) {
+            document.write(aproperty, +"<br>");
+        }
+    </script>
+</body>
+</html>

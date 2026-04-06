@@ -1,0 +1,42 @@
+
+.header {
+    background-color:blueviolet;
+    color: azure;
+    text-align: center;
+    align-items: center;
+}
+.main {
+    float: left;
+    background-color: white;
+    align-items: left;
+}
+.apj {
+    float: left;
+    padding-left: 30px;
+    padding-right: 30px;
+    border-right: 10px solid blueviolet;
+    border-left: 10px solid blueviolet;
+    color: blue;
+}
+.apj-1 {
+    padding: 10px 10px 10px 10px;
+    padding-left: 400px;
+}
+h3 {
+    background-color: blueviolet;
+    color: azure;
+}
+h2 {
+    background-color: blueviolet;
+    color: azure;
+    text-align: left;
+}
+h4 {
+    background-color: blueviolet;
+    color: azure;
+    text-overflow: ellipsis;
+}
+.Details {
+    background-color: gray;
+    color: rgb(14, 14, 14);
+}

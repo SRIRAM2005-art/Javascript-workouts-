@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Functions</title>
+</head>
+<body>
+    <h2>user-defined method</h2>
+    <h3>Functions </h3>
+    <script>
+        function greet(name){
+            console.log("Helloo, " + name + "!");
+        }
+        greet("student");
+    </script>
+    <hr>
+    <h2> build-in method </h2>
+    <h3>String Methods to UpperCase </h3>
+    <script>
+        let text = "JAVAscript";
+        document.write(text.toUpperCase() +"<br>");
+
+        document.write(text.toLowerCase());
+    </script>
+    <hr>
+    <h3> String to trim method</h3>
+    <script>
+        var s1 = "   Javascript is a case senstitve            ";
+        var s2 = s1.trim();
+        document.write(s2);
+    </script>
+    <hr>
+    <h3>math method</h3>
+    <script>
+        document.write(Math.PI +"<br>");
+        document.write(Math.max(1,4,8) +"<br>");
+        document.write(Math.random());
+    </script><hr>
+    
+    <h3> Date method </h3>
+    <script>
+        var date = new Date();
+        document.writeln("current Date: " + date.getFullYear());
+        document.writeln("current Month: " + (date.getMonth() +1));
+        document.writeln("current date: " + date.getDate());
+        document.writeln("current time: " + date.getTime());
+        document.writeln("current second :" + date.getSeconds());
+        document.writeln("current hour:" + date.getHours());
+    </script><hr>
+
+
+    <h3>Array method - push </h3>
+    <script>
+        let arr = [1,2,3,"dinesh"];
+        arr.push("mohit");
+        document.writeln(arr);
+        arr.pop();
+        document.writeln(arr);  
+    </script><hr>
+    <h3> Array method - map</h3>
+    <script>
+        let nums = [1,2,3];
+        let squares = nums.map(num => num * num);
+        document.writeln(squares);
+    </script><hr>
+    <h3> pure function</h3>
+    <script>
+        function income(salary){
+            document.writeln(salary*2);
+        }
+        income(20000);
+    </script><hr>
+    <h3> Impure functions </h3>
+    <script>
+        let decreament = 2500;
+        function amount(rate){                   
+            document.write(rate*2 - decreament  +"<br>");
+            document.write(rate*2 + decreament);
+        }
+        amount(20000);
+    </script>
+    
+    <hr>
+    <h3>First class function</h3>
+    <script>
+        const greets = function(name){
+            document.writeln("hello "+ name);
+        }
+        greets("Student")
+    </script><hr>
+
+    <h3>Higher order function</h3>
+    
+    <script>     //functions can be used as Parameters, arguments , variable 
+        function repeat(action,times){
+            for( let i=0; i <= times; i++){ 
+                action();
+            }
+        }
+        function sayHelloo(){                      
+            document.writeln("HELLOOOO!!");   
+        }
+        repeat(sayHelloo,3);
+    </script><hr>
+
+    <h3>Function Declaration</h3>
+    
+    <script>    //function Declaration using template strings (`${}`) = expression inside the string 
+        function greeting(name) {
+            return `Hello , ${name}`;
+        }
+        document.writeln(greeting("Students"));
+    </script><hr>
+
+    <h3>Functions Expression</h3>
+    
+    <script>      //arithmetic expression can be done inside th template string 
+        let num1 = 10;
+        let num2 = 20;
+        let result = `the Sum of ${num1} and ${num2} = ${num1 + num2}.`;
+        document.writeln(result);
+    </script><hr>
+
+    <h3>Arrow Function</h3>
+    
+    <script>      //reduce the code of a function , removes the {} , function , return keyword 
+        const sri =  (name) => `Helloo ${name}!`;
+        document.writeln(sri("Students"));
+    </script><hr>
+
+    <h3>Default Parameters</h3>
+   
+    <script>        // default value if the parameters is not passed
+        function ram(name = "Guest") {     //if no updated value is passed , then it will take default value 
+            return `Hello,${name}!`;
+        }
+        document.writeln(ram() + "<br>");
+        document.writeln(ram("vanakam"));
+    </script><hr>
+
+    <h3>Anonymous Function</h3>
+    
+    <script>      //it can be executed without the function name , but we have to use the parantheses outside the entire function
+        ( function(){
+            document.writeln("Welcome to IT VEDANT");
+        } )  ();
+    </script><hr>
+    
+    <h3>Math to fixed</h3>
+   
+    <script>      //used to stop the number after the decimal point 
+        let num = 123.4567;
+        document.writeln(num.toFixed(2));
+    </script><hr>
+
+    <h3>math to Precision</h3>
+    <script>
+        let iam = 123.4267;
+        document.writeln(iam.toPrecision(4));
+    </script><hr>
+
+    <h3> math to round </h3>
+    <script>
+        let rsri = 123.4567;
+        document.writeln(Math.round(rsri));
+    </script><hr>
+
+<h3>math to floor</h3>
+
+<script>     //round the entire value to the lowest value 
+    let pra = 123.4567;
+    document.writeln(Math.floor(pra));
+</script><hr>
+
+<h3>math to ceil</h3>
+
+<script>     //round the entire value to the highest value 
+    let sad = 123.001;
+    document.writeln(Math.ceil(sad));
+</script><hr>
+<br>
+<br>
+<br>
+<br>
+
+<h3>To Find the distance</h3>
+<script>
+    const walk = 3;  //average 3km/hr
+    const bike = 100;  //average 100km/hr
+    const car = 140;  //average 140km/hr
+
+    var lat1 =  12.916430220045038;  //start point
+    var long1 =  77.61153077609764;  //start point
+    var lat2 = 8.722050557202754 ;   // end point 
+    var long2 = 77.77389477550922;   // end point
+
+  // latitude is north-south  longitude is east-west
+  
+    function distance(){
+        //converts degrees to radians (because sin,cos will accept only radian value)
+        var lat1Rad = lat1*Math.PI /180;
+        var long1Rad = long1*Math.PI /180;
+        var lat2Rad = lat2*Math.PI /180;
+        var long2Rad = long2*Math.PI /180;
+
+        //haversine formula to calculate 
+        distance = Math.acos(Math.sin(lat1Rad) * Math.sin(lat2Rad) + Math.cos(lat1Rad)*Math.cos(lat2Rad)* Math.cos(long2Rad - long1Rad))*6371; //earth radius in kilometer(6371)
+
+        console.log(distance);
+        console.log(distance.toFixed(2) + "Km");
+            }
+
+            distance();  //calling the function , it displays the distance
+
+            var mode = prompt("Select the mode: \n1.walk \n2.bike \n3.car")  // to get the user input we use prompt
+            if(mode == '1'){
+                time = distance/walk   // to find the time taken this is the formula
+            }
+            else if(mode == '2'){
+                time = distance/bike 
+            }
+            else if(mode == '3'){
+                time = distance/car
+            }
+
+            // the result we got is stored in the variable called time 
+
+            console.log(time);
+            //if the time is below an hour it will be taken as minutes or in hours 
+            if(time<1){  
+                console.log("time:" +time.toFixed(2) +"Min") 
+            }
+            else{
+                console.log("time:" +time.toFixed(2) +"Hrs");
+            }
+</script>
+</body>
+</html>

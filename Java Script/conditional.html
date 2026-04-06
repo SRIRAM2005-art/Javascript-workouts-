@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>conditional statements</title>
+</head>
+<body>
+    <h1>if-else</h1>
+    <script>
+        let user_register=true;
+        if(user_register == true){
+            document.write("Please login");
+        }
+        else {
+            document.write("Please create acocunt");
+        }
+    </script>
+
+    <h1>switch-case</h1>
+    <script>
+        pay = "UPI";
+
+        switch(pay){
+            case "wallet":
+            document.write("Selected1:" + pay);
+            break;
+             case "UPI":
+            document.write("Selected2:" + pay);
+            break;
+             case "Credit card":
+            document.write("Selected3:" + pay);
+            break;
+            default :
+            document.write("Error");    
+        }
+    </script>
+    
+</body>
+</html>

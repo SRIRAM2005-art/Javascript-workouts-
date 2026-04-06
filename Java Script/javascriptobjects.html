@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Objects</title>
+</head>
+<body>
+    <h3>object literal</h3>
+    <script>
+        const user = {               //creating an object
+            name : "Dinesh" ,        //first property of the object
+            Role : "Developer"       //second property of the object
+        };
+        document.writeln(user.name+" "+user.Role);  //
+    </script><hr>
+     <script>
+        const Student = {
+            Name : "Mohit",
+            Rollno : 33,
+            degree : "B.TECH",
+            College : "jain university"
+        };
+        document.writeln(Student.Name+" "+Student.Rollno+" "+Student.degree+" "+Student.College);
+     </script><hr>
+
+
+     <h3>Using new object </h3>
+     <script>
+        const users = new Object(); //used new keyword to creat new object
+        users.name = "Shyam";
+        users.role = "Testing";
+        document.writeln(users.name+" "+users.role); //to display the object
+     </script><hr>
+
+     <h3>using constructor function</h3>   
+     <script>     //ask question
+        function Person(name,age)  {  //object is person , name and age are arguments/parameters
+            this.name = name;    //this keyword is represnting current object
+            this.age = age;
+        }
+
+
+        p = new Person("Roshan", 30);    //creating a new object from the existing object using ' new ' keyword
+        document.writeln(p.name+" "+p.age);   //display the output using the new object
+     </script><hr>
+     
+     <h3> Nested object - object inside another object</h3>
+     <script>
+        const Employee = {
+            Name:"Riya",
+            Address : {
+                city:"banglore",
+                pincode:560062
+            }
+        };
+        document.writeln(Employee.Name+" "+Employee.Address.city+" "+Employee.Address.pincode);
+     </script><hr>
+
+     <h3>Dot notation</h3> 
+     <script>     // it will give output only when there is no space in the key (ex. discount price wil not be executed ) 
+        const cart = {
+            item:"laptop",
+            price:89000,
+            "discount price":85000
+        };
+        document.writeln(cart.item+" "+cart.price+" "+cart["discount price"]);
+     </script><hr>
+
+     <h3> bracket notation</h3>
+     <script>
+        const trolly = {
+            item:"laptop",
+            price:89000,
+            "discount price":85000
+        };
+        document.writeln(trolly["item"]+" " +trolly["price"]+" "+trolly["discount price"]);
+     </script><hr>
+
+     <h3>CRUD Operation - ADD</h3>
+     <script>
+        const trollies = {
+            item:"laptop",
+            price:89000,
+            quantity: 1
+        };
+        trollies.color = "Black" ;   //adding one more key property => obejct.newproperty
+        document.writeln(trollies.item+" "+trollies.price+" "+trollies.quantity+" "+trollies.color);
+     </script><hr>
+
+         <h3>CRUD Operation - Update</h3>
+     <script>
+        const carts = {
+            item:"laptop",
+            price:89000,
+            quantity: 1
+        };
+        carts.quantity = 3 ;   //updating the existing property value 
+        document.writeln(carts.item+" "+carts.price+" "+carts.quantity);
+     </script><hr>
+
+      <h3>CRUD Operation - Delete</h3>
+     <script>
+        const cartd = {
+            item:"laptop",
+            price:89000,
+            quantity: 1,
+            color:"black"
+        };
+        delete cartd.color   //deleting the existing property value
+        document.writeln(cartd.item+" "+cartd.price+" "+cartd.quantity+" "+cartd.color);
+     </script><hr>
+
+     <h3>Use of object methods </h3>
+     <script>
+         const carta = {
+            item:"laptop",
+            price:89000,
+            quantity: 1,
+            color:"black"
+        };
+
+        document.writeln(Object.keys(carta) +"<br>");   //to diaplay only keys(property names)
+        document.writeln(Object.values(carta) +"<br>");  //to display only the values of the property
+        document.writeln(Object.entries(carta)  +"<br>");  //to display everything (both keys and values together)
+     </script><hr>
+
+     <h3>Shorthand property</h3>
+     <script>
+        let name = "Dinesh";
+        let age = 25;
+        const person = {name,age};
+        console.log(person);
+        document.writeln(JSON.stringify(person));
+     </script><hr>
+
+     <h3>computed property</h3>
+     <script>
+        const keyName = "email";
+
+        const userd = {
+            [keyName]: "rahul@gmail.com"
+        };
+        document.writeln(userd.email);
+     </script><hr>
+
+     <h3></h3>
+</body>
+</html>

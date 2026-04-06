@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrays</title>
+</head>
+<body>
+    <h3>accessing element from array</h3>
+    <script>      //to access the individual or the group elemnts from the array 
+        let box = ["apple","orange","mohit","kiwi"];
+        document.writeln(box[0] +"<br>");
+        document.writeln(box);
+    </script><hr>
+
+     <h3>array push method</h3>   
+    <script>      //adds the value at the last of the existing array
+        let boxes = ["apple","orange","mohit","kiwi"];
+        boxes.push(10);
+        document.writeln(boxes);
+    </script><hr>
+
+     <h3>array unshift method</h3>   
+    <script>      //adds the value at the first of the existing array
+        let boxs = ["apple","orange","mohit",87];
+        boxs.unshift("dinesh");
+        document.writeln(boxs);
+    </script><hr>
+
+    <h3>Array literal using loop method</h3>  
+    <script>    //uses for-loop method to display the array one by one 
+        let boxy = ["red","apple","kiwi",85];
+        for(i=0;i<boxy.length;i++) {
+            document.writeln(boxy[i] +"<br>");
+        }
+    </script><hr>
+
+    <h3>array includes method</h3>   
+    <script>    //it will check whether the array element is present or not 
+        let boxa = ["apple","orange","mohit",87];
+        document.writeln(boxa.includes("bike") +"<br>");
+        document.writeln(boxa.includes(87));
+    </script><hr>
+
+    <h3>array length method</h3>   
+    <script>    //to find the length of the array
+        let boxd = ["apple","orange","mohit",87];
+        document.writeln(boxd.length);
+    </script><hr>
+
+     <h3>typeof  method - to find the data types</h3>   
+    <script>    //datatypes of the array
+        let boxz = ["apple","orange","mohit",87];
+        document.writeln(typeof boxz);
+    </script><hr>
+
+    <h3>For loop</h3>
+    <script>
+        let number = [10,20,30,40];
+        for(i=0;i < number.length; i++) {
+            document.writeln(number[i]);
+        }
+    </script><hr>
+
+    <h3>forEach loop</h3>
+    <script>
+        let numb = [10,20,30,40];
+        numb.forEach (num => {
+            document.writeln(num)
+        });
+    </script><hr>
+
+    <h3>forOf()</h3>
+    <script>
+        let nums = [10,20,30];
+        for(let nu of nums) {
+            document.writeln(nu);
+        }
+    </script>
+
+</body>
+</html>
